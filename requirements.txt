@@ -1,0 +1,21 @@
+# Core Data Science
+numpy
+pandas
+matplotlib
+seaborn
+
+# Machine Learning
+tensorflow
+scikit-learn
+
+# Computer Vision
+opencv-python
+Pillow
+
+# Web App
+streamlit
+streamlit-drawable-canvas
+
+# Jupyter
+jupyter
+ipykernel
